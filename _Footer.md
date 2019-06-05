@@ -1,1 +1,1 @@
-PATHFINDER | Matthew Cooke | Jason Snyder Lab | University of British Columbia
+PATHFINDER | Jason Snyder Lab | University of British Columbia
