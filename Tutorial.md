@@ -1,0 +1,26 @@
+# Pathfinder introduction tutorial
+In this section we will walk you through a simple usage of pathfinder on our provided sample dataset.
+
+***
+Before starting, download our sample dataset here: <LINK>
+
+1. Launch pathfinder by calling `pathfinder` in terminal.
+![terminal](https://i.imgur.com/7YLxtkA.png)
+2. Click on -> File -> Open Directory...
+![opendirectory](https://i.imgur.com/i5w0NNA.png)
+3. Select the sample dataset and click **Choose** to confirm
+![sampleData](https://i.imgur.com/iECuWzO.png)
+4. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
+![selectWatermaze](https://i.imgur.com/a12I1XL.png)
+5. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
+![Automatic](https://i.imgur.com/MWYSCWY.png)
+6. Select **Default** for the classification parameters, and then click on **Custom**. A Custom Parameters pane will appear.
+![defaultparam](https://i.imgur.com/MWYSCWY.png)
+![Customparams](https://i.imgur.com/Fjxg47C.png)
+7. We recommend experimenting with different parameters in order to understand how they affect classification.
+8. It's time to run our analysis. Click **Calculate**. The software will now run.
+![Calculate](https://i.imgur.com/a12I1XL.png)
+9. Your CSV software will open shortly with the results!
+
+### Congratulations, you've learned how to use Pathfinder
+![celebrationStockPhoto](https://media.istockphoto.com/photos/celebrationparty-with-colorful-confettistreamers-on-white-picture-id871727100?k=6&m=871727100&s=612x612&w=0&h=1_LY5CuSD27fTFlVPKYWT_5lkc--_dh9nskDFkMq8lY=)
