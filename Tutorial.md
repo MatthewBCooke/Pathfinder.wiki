@@ -21,6 +21,7 @@ Before starting, download our sample dataset here: <LINK>
 8. It's time to run our analysis. Click **Calculate**. The software will now run.
 ![Calculate](https://i.imgur.com/a12I1XL.png)
 9. Your CSV software will open shortly with the results!
+![csvDisplay](https://live.staticflickr.com/65535/48062411576_4dc5da9198_b.jpg)
 
 ### Congratulations, you've learned how to use Pathfinder
 ![celebrationStockPhoto](https://media.istockphoto.com/photos/celebrationparty-with-colorful-confettistreamers-on-white-picture-id871727100?k=6&m=871727100&s=612x612&w=0&h=1_LY5CuSD27fTFlVPKYWT_5lkc--_dh9nskDFkMq8lY=)
