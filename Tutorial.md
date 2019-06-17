@@ -18,6 +18,7 @@ Before starting, download our sample dataset here: <LINK>
 ![defaultparam](https://i.imgur.com/MWYSCWY.png)
 ![Customparams](https://i.imgur.com/Fjxg47C.png)
 7. Set the Platform position to `35,70` and the Platform diameter to `9`
+![SetPlat](https://i.imgur.com/L7vZY4A.png)
 8. We recommend experimenting with different parameters in order to understand how they affect classification.
 9. It's time to run our analysis. Click **Calculate**. The software will now run.
 ![Calculate](https://i.imgur.com/a12I1XL.png)
