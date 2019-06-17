@@ -10,8 +10,8 @@ Before starting, download our sample dataset here: <LINK>
 ![opendirectory](https://i.imgur.com/i5w0NNA.png)
 3. Select the sample dataset and click **Choose** to confirm
 ![sampleData](https://i.imgur.com/iECuWzO.png)
-4. Because our sample dataset was outputted from Ethovision, select Ethovision from the main window.
-![selectEthovision](https://i.imgur.com/a12I1XL.png)
+4. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
+![selectWatermaze](https://i.imgur.com/a12I1XL.png)
 5. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
 ![Automatic](https://i.imgur.com/MWYSCWY.png)
 6. Select **Default** for the classification parameters, and then click on **Custom**. A Custom Parameters pane will appear.
