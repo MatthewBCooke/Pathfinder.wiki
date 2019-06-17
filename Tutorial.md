@@ -21,7 +21,6 @@ Before starting, download our sample dataset here: <LINK>
 ![SetPlat](https://i.imgur.com/L7vZY4A.png)
 8. We recommend experimenting with different parameters in order to understand how they affect classification.
 9. It's time to run our analysis. Click **Calculate**. The software will now run.
-![Calculate](https://i.imgur.com/a12I1XL.png)
 10. Your CSV software will open shortly with the results!
 ![csvDisplay](https://live.staticflickr.com/65535/48062411576_4dc5da9198_b.jpg)
 
