@@ -17,10 +17,11 @@ Before starting, download our sample dataset here: <LINK>
 6. Select **Default** for the classification parameters, and then click on **Custom**. A Custom Parameters pane will appear.
 ![defaultparam](https://i.imgur.com/MWYSCWY.png)
 ![Customparams](https://i.imgur.com/Fjxg47C.png)
-7. We recommend experimenting with different parameters in order to understand how they affect classification.
-8. It's time to run our analysis. Click **Calculate**. The software will now run.
+7. Set the Platform position to `35,70` and the Platform diameter to `9`
+8. We recommend experimenting with different parameters in order to understand how they affect classification.
+9. It's time to run our analysis. Click **Calculate**. The software will now run.
 ![Calculate](https://i.imgur.com/a12I1XL.png)
-9. Your CSV software will open shortly with the results!
+10. Your CSV software will open shortly with the results!
 ![csvDisplay](https://live.staticflickr.com/65535/48062411576_4dc5da9198_b.jpg)
 
 ### Congratulations, you've learned how to use Pathfinder
