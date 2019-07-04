@@ -4,6 +4,8 @@ Pathfinder requires you to have Python 3.6 or later. We highly recommend install
 
 For the most recent stable version, cloning the GitHub repository or installing via PyPi is possible. For the most recent beta version of the software, the develop branch of the GitHub repository will host version currently being worked on.
 
+The installation of Pathfinder requires you to use command line commands. 
+
 Installation Instructions:
 
 # Windows:
@@ -12,6 +14,7 @@ Installation Instructions:
 Launch a CMD window by launching `run` from the start menu, and typing `CMD` in Run.
 
 Once the CMD shell has opened, type `pip install jsl-pathfinder`
+> This command searches the Python package index for our software, and downloads it to your computer.
 
 Press enter
 
@@ -23,7 +26,8 @@ Open Git Bash.
 
 Change the current working directory to the location where you want the cloned directory to be made.
 
-Type `git clone https://github.com/MatthewBCooke/Pathfinder`
+Type `git clone https://github.com/MatthewBCooke/Pathfinder/`
+> git clone downloads the entire repository (folder) to your computer so that you may edit and run any of the files
 
 Press enter
 
@@ -35,6 +39,7 @@ Press enter
 Open a terminal window (located in your utilities folder under the Applications directory).
 
 Type `pip install jsl-pathfinder`
+> This command searches the Python package index for our software, and downloads it to your computer.
 
 Press return
 
@@ -45,5 +50,6 @@ Open a terminal window
 Navigate to the folder you wish to install Pathfinder into
 
 Type `git clone https://github.com/MatthewBCooke/Pathfinder/`
+> git clone downloads the entire repository (folder) to your computer so that you may edit and run any of the files
 
 press return
