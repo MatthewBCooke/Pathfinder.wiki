@@ -1,10 +1,12 @@
 # Pathfinder introduction tutorial
 In this section we will walk you through a simple usage of pathfinder on our provided sample dataset.
+The instructions follow the step-by-step process of running a dataset through Pathfinder on **Mac** computers. The process is the same provided you launch Pathfinder using the CMD window on a Windows machine.
 
 ***
 Before starting, download our sample dataset here: https://drive.google.com/open?id=1sqobGKZ5kOwJ5HYOwHvH_UhC60F_NsNY
 
 1. Launch pathfinder by calling `pathfinder` in terminal.
+> Terminal can be found in the Utilities folder on Mac, and is the CMD window in Windows XP,7,8 and 10.
 ![terminal](https://i.imgur.com/7YLxtkA.png)
 2. Click on -> File -> Open Directory...
 ![opendirectory](https://i.imgur.com/i5w0NNA.png)
