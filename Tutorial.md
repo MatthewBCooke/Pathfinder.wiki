@@ -16,10 +16,12 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 ![selectWatermaze](https://i.imgur.com/a12I1XL.png)
 5. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
 ![Automatic](https://i.imgur.com/MWYSCWY.png)
-6. Select **Default** for the classification parameters, and then click on **Custom**. A Custom Parameters pane will appear.
+6. Select **Default** for the classification parameters.
 ![defaultparam](https://i.imgur.com/MWYSCWY.png)
+6.1 Clicking on **Custom** will cause a custom parameters pane to appear.
 ![Customparams](https://i.imgur.com/Fjxg47C.png)
-7. Set the Platform position to `35,70` and the Platform diameter to `9`
+6.2 Close the custom parameters pane.
+7. Optionally, you can set the Platform position to `35,70` (the centre of the platform) and the Platform diameter to `9`
 ![SetPlat](https://i.imgur.com/L7vZY4A.png)
 8. We recommend experimenting with different parameters in order to understand how they affect classification.
 9. It's time to run our analysis. Click **Calculate**. The software will now run.
