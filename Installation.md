@@ -23,7 +23,7 @@ Open Git Bash.
 
 Change the current working directory to the location where you want the cloned directory to be made.
 
-git clone https://github.com/MatthewBCooke/Pathfinder
+Type `git clone https://github.com/MatthewBCooke/Pathfinder`
 
 Press enter
 
