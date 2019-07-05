@@ -64,8 +64,8 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 
 * **Average distance to centre**: The average distance of the animal to the centre of the pool.
 
-* **Inner wall zone**: Amount of the trial the animal must spend in the larger thigmotaxis zone (further from the wall).
+* **Larger thigmotaxis zone**: Percent of time of the trial the animal must spend in the larger thigmotaxis zone (further from the wall).
 
-* **Outer wall zone**: Amount of the trial the animal must spend in the smaller thigmotaxis zone (closer to the wall).
+* **Smaller thigmotaxis zone**: Amount of the trial the animal must spend in the smaller thigmotaxis zone (closer to the wall).
 
 
