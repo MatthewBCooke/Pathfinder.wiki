@@ -47,7 +47,7 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 
 * **Heading error**: The heading error is calculated between every data point and averaged. Heading error is defined as degrees off of a straight line to the centre of the platform.
 
-* **Distance to swim path centroid**: This is the mean position of the animals swim. For focal search, we calculate the mean distance to the centre of the swim.
+* **Distance to swim path centroid**: This is the mean position of all of the animals coordinates over a given trial. For **Focal Search**, we calculate the mean distance to the centre of the swim path centroid.
 
 * **Distance to platform**: The mean distance to the centre of the platform.
 
@@ -60,7 +60,7 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 * **Quadrants visited**: The number of quadrants the animal enters (NE, SE, SW, NW).
 
 * **Pool coverage**: How much area of the pool has been traversed.
-> In order to gain insight into how much of the pool has been traversed, the pool is divided into a `(pool diameter)/10 x (pool diameter)/10` grid, and when the animal visits any of these sections they are marked as visited. Area traversed is defined as `number of grid cell traversed / total number of grid cells`.
+> In order to gain insight into how much of the pool has been traversed, the pool is divided into a `(pool diameter)/10 x (pool diameter)/10` grid, and when the animal visits any of these bins they are marked as visited. Area traversed is defined as `number of bins traversed / total number of bins`.
 
 * **Average distance to centre**: The average distance the animal is to the centre of the pool.
 
