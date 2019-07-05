@@ -1,0 +1,70 @@
+### Main Window
+
+* Platform Position: X and Y coordinates entered `x,y` of the centre of the escape platform.
+> Automatic determination will attempt to automatically calculate the position based on where the animal is located at the end of a trial
+
+* I Platform Diameter: The diameter of the escape platform in cm
+> Automatic determination will attempt to estimate the diameter by taking the min and max x and y coordinates at the end of all trials.
+
+* Pool Diameter: The (inner) diameter of the water maze in cm.
+> Automatic determination will take the maximum X coordinate and subtract the minimum X coordinate, as well as for Y, and average the two.
+
+* Pool Centre: The centre of the water maze in X and Y entered `x,y`
+> Automatic determination will take the middle of the diameter in both the X and Y directions.
+
+* Old Platform Position: Not currently used for any of the 8 basic strategies, however, can easily be implemented for strategies such as perseverance or others that rely on multiple platforms. Centre of the position of the previous platform entered `x,y`
+
+* Corridor Width: The width of the swimming corridor for **Directed Search** in degrees. This corridor begins at the start position of the trial and expands centred on the middle of the platform ½ of the entered value on each side. 
+> E.g. A 40 degree corridor would start at the `x,y` start point of the trial and continue 20 degrees to the left and 20 degrees to the right of the centre of the platform.
+
+* Chaining width: The diameter (in cm) of the **Chaining** annulus zone that is centred at middle of the escape platform. 
+> E.g. A chaining width of 30 cm would create an annulus zone 15 cm to each side of the platform spanning all quadrants, centred at the pool centre.
+
+* Thigmotaxis Zone Size: The distance from the pool wall (in cm) to be considered for **Thigmotaxis**. This is further broken down in the custom parameters pane into an outer wall zone (the closer ½ of this value to the pool wall) and an inner wall zone (the further ½ of this value to the pool wall).
+> E.g. A thigmotaxis zone size of 15 cm would create an outer wall zone of 7.5cm (from 0 to 7.5 cm from the pool wall) and an inner wall zone of 7.5cm (from 0cm to 15cm from the pool wall).
+
+* Pixels/cm: This will convert the inputted data from pixels to cm if it is not already that way. This is important only if you have your above defined measurements in cm however your water maze data is not outputted in the same units. Your data will be divided by the value entered here, if `Scale values` is selected.
+
+* Output File: The file in which the results are stored. The `results/` prefix indicates the folder to store the result files in.
+> Default is just results `current date and time`
+
+* Scale values: Whether or not to use the Pixels/cm scaling defined above.
+
+* Manual categorization for uncategorized trials: This will display the *Manual Categorization Window* for any trial that Pathfinder cannot automatically categorize into search strategies.
+
+* Manual categorization for all trials: Pathfinder will not automatically categorize search strategies, instead the *Manual Categorization Window* will appear for each trial and prompt for manual categorization.
+
+* Run entropy calculation: **Requires the MATLAB engine** Will enable the entropy calculation to be run in order to provide another measure of performance for the water maze. This process is **slow** and very intensive.
+
+***
+
+### Custom Parameters Pane
+
+The custom parameters pane allows you to set minima and maxima for classification into the specific strategies. Below I will define the parameters used, however, the custom pane is asking for bounds on these parameters.
+
+* Cumulative Search Error: This is a measure of deviation from the optimal path. The optimal path is calculated using the animals velocity and the summed estimated distance from the platform. This ideal total distance is subtracted from the actually distance to get the cumulative search error.
+
+* Heading error: The heading error is calculated between every data point and averaged. Heading error is defined as degrees off of a straight line to the centre of the platform.
+
+* Distance to swim path centroid: This is the mean position of the animals swim. For focal search, we calculate the mean distance to the centre of the swim.
+
+* Distance to platform: The mean distance to the centre of the platform.
+
+* Distance covered: Total distance the animal swims. 
+
+* Angular corridor percent: The percent of the trial that the animal must spend in the corridor defined on the main page for **Directed Search**
+
+* Time in annulus zone: The percent of time of the trial the animal must spend in the annulus zone defined on the main page for **Chaining**
+
+* Quadrants visited: The number of quadrants the animal enters (NE,SE,SW,NW).
+
+* Pool coverage: How much area of the pool has been traversed.
+> In order to gain insight into how much of the pool has been traversed, the pool is divided into a `(pool diameter)/10 x (pool diameter)/10` grid, and when the animal visits any of these sections they are marked as visited. Area traversed is defined as `number of grid cell traversed / total number of grid cells`.
+
+* Average distance to centre: The average distance the animal is to the centre of the pool.
+
+* Inner wall zone: Amount of the trial the animal must spend in the larger thigmotaxis zone (further from the wall).
+
+* Outer wall zone: Amount of the trial the animal must spend in the smaller thigmotaxis zone (closer to the wall).
+
+
