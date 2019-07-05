@@ -43,9 +43,11 @@
 The custom parameters pane allows you to set minima and maxima for classification into the specific strategies. Below I will define the parameters used, however, the custom pane is asking for bounds on these parameters.
 
 * **Cumulative Search Error**: This is a measure of deviation from the optimal path. 
-> The optimal path is calculated using the animals velocity and the summed estimated distance from the platform. This ideal total distance is subtracted from the actually distance to get the cumulative search error.
+> At every time point we take the animal's average velocity for the trial and calculate how far the animal would be from the platform if it swam at that velocity in a straight line towards the platform. We then check how far the animal actually is after this time point and subtract the ideal distance. This gives us an error value for every time point in a trial. The sum of these errors is the Cumulative Search Error.
 
-* **Heading error**: The heading error is calculated between every data point and averaged. Heading error is defined as degrees off of a straight line to the centre of the platform.
+* **Average Heading error**: The heading error is calculated between every data point and averaged. Heading error is defined as degrees off of a straight line to the centre of the platform at every time point.
+
+* **Initial Heading error**: The initial heading error is calculated at the beginning of the trial. We average the heading error for the first 1 second of the trial. 
 
 * **Distance to swim path centroid**: This is the mean position of all of the animals coordinates over a given trial. For **Focal Search**, we calculate the mean distance to the centre of the swim path centroid.
 
@@ -67,5 +69,4 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 * **Larger thigmotaxis zone**: Percent of time of the trial the animal must spend in the larger thigmotaxis zone (further from the wall).
 
 * **Smaller thigmotaxis zone**: Amount of the trial the animal must spend in the smaller thigmotaxis zone (closer to the wall).
-
 
