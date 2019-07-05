@@ -3,7 +3,7 @@
 * Platform Position: X and Y coordinates entered `x,y` of the centre of the escape platform.
 > Automatic determination will attempt to automatically calculate the position based on where the animal is located at the end of a trial
 
-* I Platform Diameter: The diameter of the escape platform in cm
+* Platform Diameter: The diameter of the escape platform in cm
 > Automatic determination will attempt to estimate the diameter by taking the min and max x and y coordinates at the end of all trials.
 
 * Pool Diameter: The (inner) diameter of the water maze in cm.
