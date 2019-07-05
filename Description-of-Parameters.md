@@ -4,7 +4,7 @@
 > Automatic determination will attempt to automatically calculate the position based on where the animal is located at the end of a trial
 
 * Platform Diameter: The diameter of the escape platform in cm
-> Automatic determination will attempt to estimate the diameter by taking the min and max x and y coordinates for the complete set of trials.
+> Automatic determination will attempt to estimate the diameter by taking the min and max x and y coordinates for the complete set of trials. The software will attempt to exclude outliers (e.g. probe trials included in the dataset).
 
 * Pool Diameter: The (inner) diameter of the water maze in cm.
 > Automatic determination will take the maximum X coordinate and subtract the minimum X coordinate, as well as for Y, and average the two.
@@ -12,7 +12,7 @@
 * Pool Centre: The centre of the water maze in X and Y entered `x,y`
 > Automatic determination will take the middle of the diameter in both the X and Y directions.
 
-* Old Platform Position: Not currently used for any of the 8 basic strategies, however, can easily be implemented for strategies such as perseverance or others that rely on multiple platforms. Centre of the position of the previous platform entered `x,y`
+* Old Platform Position: This variable is not currently used for any of the 8 basic strategies, however, we included this field so that it can easily be implemented for strategies such as perseverance or others that rely on multiple platforms. Centre of the position of the previous platform entered `x,y`.
 
 * Corridor Width: The width of the swimming corridor for **Directed Search** in degrees. This corridor begins at the start position of the trial and expands centred on the middle of the platform ½ of the entered value on each side. 
 > E.g. A 40 degree corridor would start at the `x,y` start point of the trial and continue 20 degrees to the left and 20 degrees to the right of the centre of the platform.
