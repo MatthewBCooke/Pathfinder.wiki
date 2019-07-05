@@ -57,7 +57,7 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 
 * **Time in annulus zone**: The percent of time of the trial the animal must spend in the annulus zone defined on the main page for **Chaining**
 
-* **Quadrants visited**: The number of quadrants the animal enters (NE,SE,SW,NW).
+* **Quadrants visited**: The number of quadrants the animal enters (NE, SE, SW, NW).
 
 * **Pool coverage**: How much area of the pool has been traversed.
 > In order to gain insight into how much of the pool has been traversed, the pool is divided into a `(pool diameter)/10 x (pool diameter)/10` grid, and when the animal visits any of these sections they are marked as visited. Area traversed is defined as `number of grid cell traversed / total number of grid cells`.
