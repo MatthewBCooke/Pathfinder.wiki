@@ -4,7 +4,7 @@
 > Automatic determination will attempt to automatically calculate the position based on where the animal is located at the end of a trial
 
 * Platform Diameter: The diameter of the escape platform in cm
-> Automatic determination will attempt to estimate the diameter by taking the min and max x and y coordinates at the end of all trials.
+> Automatic determination will attempt to estimate the diameter by taking the min and max x and y coordinates for the complete set of trials.
 
 * Pool Diameter: The (inner) diameter of the water maze in cm.
 > Automatic determination will take the maximum X coordinate and subtract the minimum X coordinate, as well as for Y, and average the two.
