@@ -62,7 +62,7 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 * **Pool coverage**: How much area of the pool has been traversed.
 > In order to gain insight into how much of the pool has been traversed, the pool is divided into a `(pool diameter)/10 x (pool diameter)/10` grid, and when the animal visits any of these bins they are marked as visited. Area traversed is defined as `number of bins traversed / total number of bins`.
 
-* **Average distance to centre**: The average distance the animal is to the centre of the pool.
+* **Average distance to centre**: The average distance of the animal to the centre of the pool.
 
 * **Inner wall zone**: Amount of the trial the animal must spend in the larger thigmotaxis zone (further from the wall).
 
