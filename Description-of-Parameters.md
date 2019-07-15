@@ -42,8 +42,8 @@
 
 The custom parameters pane allows you to set minima and maxima for classification into the specific strategies. Below I will define the parameters used, however, the custom pane is asking for bounds on these parameters.
 
-* **Cumulative Search Error**: This is a measure of deviation from the optimal path. 
-> At every time point we take the animal's average velocity for the trial and calculate how far the animal would be from the platform if it swam at that velocity in a straight line towards the platform. We then check how far the animal actually is after this time point and subtract the ideal distance. This gives us an error value for every time point in a trial. The sum of these errors is the Cumulative Search Error.
+* **Ideal Path Error**: This is a measure of deviation from the optimal path. 
+> At every time point we take the animal's average velocity for the trial and calculate how far the animal would be from the platform if it swam at that velocity in a straight line towards the platform. We then check how far the animal actually is after this time point and subtract the ideal distance. This gives us an error value for every time point in a trial. The sum of these errors is the Ideal Path Error.
 
 * **Average Heading error**: The heading error is calculated between every data point and averaged. Heading error is defined as degrees off of a straight line to the centre of the platform at every time point.
 
