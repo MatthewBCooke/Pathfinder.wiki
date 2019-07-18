@@ -1,4 +1,10 @@
+# Strategy examples
+
 ![Strategy examples](http://snyderlab.com/pathfinder/stratexamples.jpg)
+
+# Parameter examples
+
+![parameters](http://snyderlab.com/pathfinder/parameters.jpg)
 
 ### Main Window
 
