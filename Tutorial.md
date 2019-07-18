@@ -24,4 +24,4 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 ![csvDisplay](http://snyderlab.com/pathfinder/output.jpg)
 
 ### Congratulations, you've learned how to use Pathfinder
-![celebrationStockPhoto](https://media.istockphoto.com/photos/celebrationparty-with-colorful-confettistreamers-on-white-picture-id871727100?k=6&m=871727100&s=612x612&w=0&h=1_LY5CuSD27fTFlVPKYWT_5lkc--_dh9nskDFkMq8lY=)
+![celebrationStockPhoto](https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.istockphoto.com%2Fvectors%2Fcolorful-party-popper-vector-id822262038%3Fk%3D6%26m%3D822262038%26s%3D612x612%26w%3D0%26h%3DGqHXQd86ZJHzXRCetR8N4ssrL5i6Q0Qo9S-cQeRmcEo%3D&f=1)
