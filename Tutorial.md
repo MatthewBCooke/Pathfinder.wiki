@@ -13,8 +13,8 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 4. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
 ![selectWatermaze](http://snyderlab.com/pathfinder/main.jpg)
 5. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
-6.1 Clicking on **Custom** will cause a custom parameters pane to appear.
-![Customparams](http://snyderlab.com/pathfinder/parameters.jpg)
+6.1 Clicking on **Settings** will cause a settings parameters pane to appear.
+![Customparams](http://snyderlab.com/pathfinder/settings.jpg)
 6.2 Close the custom parameters pane.
 7. Optionally, you can set the Platform position to `35,70` (the centre of the platform) and the Platform diameter to `9`
 ![SetPlat](http://snyderlab.com/pathfinder/main.jpg)
