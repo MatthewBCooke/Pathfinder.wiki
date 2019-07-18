@@ -1,3 +1,3 @@
 The Pathfinder package is a animal search strategy analysis tool for the Morris Water Maze. The program analyses X-Y coordinate data exported from tracking software (currently supports Ethovision, Anymazy, WaterMaze, and ezTrack). We then calculate the best-fit search strategy for the trial. We analyse the data and fit it into one of 9 search strategies: Direct Swim, Directed Search, Focal Search, Spatial indirect, Chaining, Scanning, Thigmotaxis, and Random Search.
 
-![MainDisplay](https://live.staticflickr.com/65535/48062456503_3479c0c828_b.jpg/)
+![MainDisplay](http://snyderlab.com/pathfinder/main.jpg)
