@@ -8,9 +8,7 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 1. Launch pathfinder by calling `pathfinder` in terminal.
 > Terminal can be found in the Utilities folder on Mac, and is the CMD window in Windows XP, 7, 8 and 10.
 ![terminal](http://snyderlab.com/pathfinder/terminal.jpg)
-2. Click on -> File -> Open Directory...
-![opendirectory](http://snyderlab.com/pathfinder/opendirectory.jpg)
-3. Select the sample dataset and click **Choose** to confirm
+2. Click on -> File -> Open Directory... and select the sample dataset and click **Choose** to confirm
 ![sampleData](http://snyderlab.com/pathfinder/selectdirectory.jpg)
 4. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
 ![selectWatermaze](http://snyderlab.com/pathfinder/main.jpg)
