@@ -30,14 +30,21 @@
 
 8. Your results will be saved as a `.csv` file with whatever name was chosen in the *Output File* field. You will also receive a log file of the excecution, and any generated paths saved in your present working directory.
 
+### Heatmaps
+
 ![Heatmap parameters](http://snyderlab.com/pathfinder/heatmapparams.jpg)
 
-3. The parameters panel lets you tailor the output to your needs:
+1. The parameters panel lets you tailor the output to your needs:
 
     1. Grid size. This roughly translates into how many bins to put the data in. For more information on grid size see matplotlib documentation: http://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.hexbin.html
 
     2. Maximum Value. This will allow you to change at which value the points in the heatmap will become their most saturated (dark red). Setting 'Auto' will dynamically assign the maximum value to be equal to the value of the maximum grid.
 
-4. You can then click generate, and our software will plot a heatmap of your trial data.
+
+    3. Day: A day or range of days to use for calculating the heatmaps. (E.g. 1 or 3-6 or All)
+
+    4. Trial: A trial or range of trials on the above selected days. (E.g. All or 1-4 or 2)
+
+2. You can then click generate, and our software will plot a heatmap of your trial data.
 
 ![heatmap display](http://snyderlab.com/pathfinder/heatmap.jpg)
