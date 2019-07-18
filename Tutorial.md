@@ -10,17 +10,17 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 ![terminal](http://snyderlab.com/pathfinder/terminal.jpg)
 2. Click on -> File -> Open Directory... and select the sample dataset and click **Choose** to confirm
 ![sampleData](http://snyderlab.com/pathfinder/selectdirectory.jpg)
-4. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
+3. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
 ![selectWatermaze](http://snyderlab.com/pathfinder/main.jpg)
-5. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
-6.1 Clicking on **Settings** will cause a settings parameters pane to appear.
+4. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
+5.1 Clicking on **Settings** will cause a settings parameters pane to appear.
 ![Customparams](http://snyderlab.com/pathfinder/settings.jpg)
-6.2 Close the custom parameters pane.
-7. Optionally, you can set the Platform position to `35,70` (the centre of the platform) and the Platform diameter to `9`
+5.2 Close the custom parameters pane.
+6. Optionally, you can set the Platform position to `35,70` (the centre of the platform) and the Platform diameter to `9`
 ![SetPlat](http://snyderlab.com/pathfinder/main.jpg)
-8. We recommend experimenting with different parameters in order to understand how they affect classification.
-9. It's time to run our analysis. Click **Calculate**. The software will now run.
-10. Your CSV software will open shortly with the results!
+7. We recommend experimenting with different parameters in order to understand how they affect classification.
+8. It's time to run our analysis. Click **Calculate**. The software will now run.
+9. Your CSV software will open shortly with the results!
 ![csvDisplay](http://snyderlab.com/pathfinder/output.jpg)
 
 ### Congratulations, you've learned how to use Pathfinder
