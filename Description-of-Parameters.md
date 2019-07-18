@@ -1,3 +1,5 @@
+![Strategy examples](http://snyderlab.com/pathfinder/stratexamples.jpg)
+
 ### Main Window
 
 * **Platform Position**: X and Y coordinates entered `x,y` of the centre of the escape platform.
