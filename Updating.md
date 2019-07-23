@@ -9,7 +9,7 @@ Updating pathfinder depends on the installation method you used.
 PyPi:
 Updating with PyPi is easy. Simply open a CMD window and type the following:
 
-`pip install pathfinder --upgrade`
+`pip install jsl-pathfinder --upgrade`
 > This command visit the Python package index and checks for updates. If found, files that need updating the the Pathfinder directory will be upgraded.
 
 GitHub:
@@ -33,7 +33,7 @@ if you wish to install the beta version of the Software
 PyPi:
 Updating with PyPi is easy. Simply open a terminal window and type the following:
 
-`pip install pathfinder --upgrade`
+`pip install jsl-pathfinder --upgrade`
 > This command visit the Python package index and checks for updates. If found, files that need updating the the Pathfinder directory will be upgraded.
 
 ***
