@@ -28,7 +28,7 @@
 * **Chaining width**: The diameter (in cm) of the **Chaining** annulus zone that is centred at middle of the escape platform. 
 > E.g. A chaining width of 30 cm would create an annulus zone 15 cm to each side of the platform spanning all quadrants, centred at the pool centre.
 
-* **Thigmotaxis Zone Size**: The distance from the pool wall (in cm) to be considered for **Thigmotaxis**. This is further broken down in the custom parameters pane into an outer wall zone (the closer ½ of this value to the pool wall) and an inner wall zone (the further ½ of this value to the pool wall).
+* **Thigmotaxis Zone Size**: The distance from the pool wall (in cm) to be considered for **Thigmotaxis**. This is further broken down in the custom parameters pane into an outer wall zone (the closer ½ of this value to the pool wall) and an inner wall zone (the further ½ of this value to the pool wall (inclusive of the outer zone)).
 > E.g. A thigmotaxis zone size of 15 cm would create an outer wall zone of 7.5cm (from 0 to 7.5 cm from the pool wall) and an inner wall zone of 7.5cm (from 0cm to 15cm from the pool wall).
 
 * **Pixels/cm**: This will convert the inputted data from pixels to cm if it is not already that way. This is important only if you have your above defined measurements in cm however your water maze data is not outputted in the same units. Your data will be divided by the value entered here, if `Scale values` is selected.
@@ -74,7 +74,7 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 
 * **Average distance to centre**: The average distance of the animal to the centre of the pool.
 
-* **Larger thigmotaxis zone**: Percent of time of the trial the animal must spend in the larger thigmotaxis zone (further from the wall).
+* **Inner thigmotaxis zone**: Percent of time of the trial the animal must spend in the inner (larger) thigmotaxis zone (further from the wall).
 
-* **Smaller thigmotaxis zone**: Amount of the trial the animal must spend in the smaller thigmotaxis zone (closer to the wall).
+* **Outer thigmotaxis zone**: Amount of the trial the animal must spend in the outer (smaller) thigmotaxis zone (closer to the wall).
 
