@@ -4,7 +4,7 @@ A: Check out our installation instructions here: https://github.com/MatthewBCook
 ***
 
 2. Q: How do you update Pathfinder to the latest version?
-A: Instructions on how to update can be found at https://github.com/MatthewBCooke/Pathfinder/wiki/Updating
+A: You can use the Help menu of Pathfinder and select Update. Alternatively, instructions on how to update can be found at https://github.com/MatthewBCooke/Pathfinder/wiki/Updating
 
 ***
 
