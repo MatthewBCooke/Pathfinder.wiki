@@ -74,7 +74,7 @@ The custom parameters pane allows you to set minima and maxima for classificatio
 
 * **Average distance to centre**: The average distance of the animal to the centre of the pool.
 
-* **Thigmotaxis zone**: Percent of trial duration that the animal must spend in the standard thigmotaxis zone.
+* **Full Thigmotaxis zone**: Percent of trial duration that the animal must spend in the standard thigmotaxis zone.
 
 * **Small thigmotaxis zone**: Percent of trial duration that the animal must spend in the smaller thigmotaxis zone.
 
