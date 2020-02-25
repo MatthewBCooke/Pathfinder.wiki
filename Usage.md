@@ -48,3 +48,19 @@
 2. You can then click generate, and our software will plot a heatmap of your trial data.
 
 ![heatmap display](http://snyderlab.com/pathfinder/heatmap.jpg)
+
+
+### Multiple ROI
+
+![ROI](http://snyderlab.com/pathfinder/pathfinder_addROI.png)
+
+1. You can use the 'Add Goal...' button to add an unlimited number of goal locations or regions of interest. The will allow Pathfinder to calculate relative to each position.
+
+### Defining Software
+
+![ROI](http://snyderlab.com/pathfinder/pathfinder_define.png)
+
+1. You can use the "Define.." button if Pathfinder is unable to read your software files.
+
+2. A window will open asking you to select a sample file from your dataset.
+    1. You will then select the appropriate X, Y, and Time columns in your sample file.
