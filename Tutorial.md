@@ -17,7 +17,7 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 ![Customparams](http://snyderlab.com/pathfinder/settings.jpg)
 6. Close the custom parameters pane.
 7. Optionally, you can set the Platform position to `35,70` (the centre of the platform) and the Platform diameter to `9`
-![SetPlat](http://snyderlab.com/pathfinder/main.jpg)
+![SetPlat](http://snyderlab.com/pathfinder/pathfinder_main.png)
 8. We recommend experimenting with different parameters in order to understand how they affect classification.
 9. It's time to run our analysis. Click **Calculate**. The software will now run.
 10. Your CSV software will open shortly with the results!
