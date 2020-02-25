@@ -11,7 +11,7 @@ Before starting, download our sample dataset here: https://drive.google.com/open
 2. Click on -> File -> Open Directory... and select the sample dataset and click **Choose** to confirm
 ![sampleData](http://snyderlab.com/pathfinder/selectdirectory.jpg)
 3. Because our sample dataset was outputted from WaterMaze, select WaterMaze from the main window.
-![selectWatermaze](http://snyderlab.com/pathfinder/main.jpg)
+![selectWatermaze](http://snyderlab.com/pathfinder/pathfinder_main.png)
 4. Our sample dataset has a singular platform position, and therefore, can be left with all parameters automatically calculated. 
 5 Clicking on **Settings** will cause a settings parameters pane to appear.
 ![Customparams](http://snyderlab.com/pathfinder/settings.jpg)
