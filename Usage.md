@@ -2,7 +2,7 @@
 
 1. The program can be opened by calling pathfinder.
 2. This will open up the GUI window.
-![Window Preview](http://snyderlab.com/pathfinder/main.jpg)
+![Window Preview](http://snyderlab.com/pathfinder/pathfinder_main.png)
 3. You can then select an inividual file or a directory containing files from the File dropdown menu. These files must be Excel files if you are using Ethovision tracking software, and CSV files if you are using Anymaze, Watermaze, or ezTrack software.
 
 
