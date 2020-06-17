@@ -58,9 +58,13 @@
 
 ### Defining Software
 
+Defining software allows Pathfinder to accept data from CSV or Excel that we haven't yet added support for. This works by prompting the user to select a sample file, and by selecting relevant cells, instructs Pathfinder where to look when dealing with the dataset. 
+
 ![ROI](http://snyderlab.com/pathfinder/pathfinder_define.png)
 
 1. You can use the "Define.." button if Pathfinder is unable to read your software files.
 
-2. A window will open asking you to select a sample file from your dataset.
+2. Click on the Define button on the main View pane and a popup will appear. Select a sample file that is the same format as your dataset.
+
+3. A window will open asking you to select a sample file from your dataset.
     1. You will then select the appropriate X, Y, and Time columns in your sample file.
