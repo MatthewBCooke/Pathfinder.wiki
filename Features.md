@@ -1,11 +1,3 @@
-### Launching Pathfinder
-
-1. The program can be opened by calling pathfinder.
-2. This will open up the GUI window.
-![pathfinder_launch](https://user-images.githubusercontent.com/7039454/86947608-d5d6b400-c100-11ea-970c-f1ec05833de7.gif)
-3. You can then select an inividual file or a directory containing files from the File dropdown menu. These files must be Excel files if you are using Ethovision tracking software, and CSV files if you are using Anymaze, Watermaze, or ezTrack software.
-
-
 ### Search Strategy Analysis
 
 1. For search strategy analysis we have multiple options. To set your own strategy parameters, click custom.
@@ -16,7 +8,7 @@
 
 3. In the custom parameters pane, you can select and deselect any of the search strategies. Deselecting Strategies will remove them from consideration. You can also define the cutoff values for each strategy. See https://github.com/MatthewBCooke/Pathfinder/wiki/Description-of-Parameters for detailed description of parameters
 
-4. Once you have chosen your parameters, be sure to select your tracking software. Ethovision, Anymaze, ezTrack and Watermaze are currently supported. 
+4. Once you have chosen your parameters, be sure to select your tracking software. Ethovision, Anymaze, ezTrack and Watermaze are currently supported. We also have a "Define" button that allows users to import most non-supported files.
 
 5. You may then alter the main values to suit your data. Platform position, pool centre, and pool diameter can be automatically calculated for groups of trials using one constant platform location. For all other data you must manually define these values (Example: `Platform Position (x,y) | 6.53,-17.3`).
 
@@ -30,7 +22,7 @@
 
 ![pathfinder_calculate](https://user-images.githubusercontent.com/7039454/86947699-00287180-c101-11ea-978c-89d4bd95e3c5.gif)
 
-8. Your results will be saved as a `.csv` file with whatever name was chosen in the *Output File* field. You will also receive a log file of the excecution, and any generated paths saved in your present working directory.
+8. Your results will be saved as a `.csv` file with whatever name was chosen in the *Output File* field. You will also receive a log file of the excecution ("Logs" folder), and any generated paths from manual catagorization will be saved under "Paths" in your present working directory.
 
 ### Heatmaps
 
@@ -47,7 +39,7 @@
 
     4. Trial: A trial or range of trials on the above selected days. (E.g. All or 1-4 or 2)
 
-2. You can then click generate, and our software will plot a heatmap of your trial data.
+2. You can then click generate, and our software will plot a heatmap of your trial data. These will be saved in the "Heatmaps" subfolder.
 
 ![heatmap display](http://snyderlab.com/pathfinder/heatmap.jpg)
 
@@ -71,4 +63,6 @@ Defining software allows Pathfinder to accept data from CSV or Excel that we hav
 3. A window will open asking you to select a sample file from your dataset.
     1. You will then select the appropriate X, Y, and Time columns in your sample file.
 4. IT IS IMPORTANT THAT YOU THEN RE-OPEN THE DATASET USING THE FILE MENU, EITHER BY OPEN DIRECTORY OR FILE, BEFORE ATTEMPTING TO CALCULATE.
+
 ![pathfinder_open_directory](https://user-images.githubusercontent.com/7039454/86947834-2e0db600-c101-11ea-8e7c-f12d2117f3b8.gif)
+
