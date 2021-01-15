@@ -18,5 +18,10 @@
 
 ***
 
+**Issue**: Pathfinder won't install; Error `command not found: pip`
+**Possible solution**: Try pip3 install jsl-pathfinder
+
+***
+
 **Issue**: 
 **Possible solution**:
